@@ -1,1 +1,3 @@
-sidebar example
+* [[Home]]
+* [[Developer Guide]]
+* [[User Guide]]
