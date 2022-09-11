@@ -2,13 +2,14 @@
 
 1. Navigate to the [Craftdomizer mod page](https://www.raftmodding.com/mods/craftdomizer).
 2. Open the HyTekModLoader Launcher, click on the Mods Folder button (above the Mod Creator button).
+[[HyTeKModLoaderLauncher_ClickModFolder.png]]
 3. Navigate into the `ModData` folder and create a folder called `Craftdomizer`.
 4. Navigate to the [Craftdomizer GitHub page](https://raftdomizer.github.io/craftdomizer/).
 5. Click the `Generate Preview` button.
 6. Click the `Save Override` button and save the file `CraftingMenuOverride.json` inside the `ModData/Craftdomizer` folder
 7. Open the HyTekModLoader Launcher and click the `Play` button below the `Welcome! RaftModLoader...` banner.
 8. In the `Raft Mod Loader` menu, select `Mod Manager` (above the `Servers` option).
-9. Press the plug icon associated to the `Craftdomizer` mod.
+9.  Press the plug icon associated to the `Craftdomizer` mod.
 10. (Recommended) Start a new game on a difficulty of your choice.
 11. Have fun :D!
 12. (Optional) Review the F.A.Q. question for any open questions.
