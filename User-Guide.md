@@ -2,7 +2,7 @@
 
 1. Navigate to the [Craftdomizer mod page](https://www.raftmodding.com/mods/craftdomizer).
 2. Open the HyTekModLoader Launcher, click on the Mods Folder button (above the Mod Creator button).
-[[HyTeKModLoaderLauncher_ClickModFolder.png]]
+[[images/HyTeKModLoaderLauncher_ClickModFolder.png]]
 3. Navigate into the `ModData` folder and create a folder called `Craftdomizer`.
 4. Navigate to the [Craftdomizer GitHub page](https://raftdomizer.github.io/craftdomizer/).
 5. Click the `Generate Preview` button.
