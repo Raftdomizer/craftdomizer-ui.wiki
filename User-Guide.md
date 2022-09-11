@@ -6,7 +6,7 @@
 3. Navigate into the `ModData` folder and create a folder called `Craftdomizer`.
 [[images/ModRaftLoaderCraftdomizerFolderLocation.png]]
 4. Navigate to the [Craftdomizer GitHub page](https://raftdomizer.github.io/craftdomizer/).
-[[CraftdomizerGitHubPages.png]]
+[[images/CraftdomizerGitHubPages.png]]
 5. Click the `Generate Preview` button.
 6. Click the `Save Override` button and save the file `CraftingMenuOverride.json` inside the `ModData/Craftdomizer` folder
 7. Open the HyTekModLoader Launcher and click the `Play` button below the `Welcome! RaftModLoader...` banner.
